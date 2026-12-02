@@ -1,0 +1,15 @@
+/*Navigation bar*/
+ .custom-nav { 
+    background-color:#cce7ce;
+ } 
+ .custom-nav.Navbar-brand {
+    color:white;
+    font-size:24px;
+ }
+  .custom-nav.nav-link {
+     color:white;
+      margin-right:10px;
+  }
+ .custom-nav.nav-link:hover {
+     color:#e7b964;
+ }
