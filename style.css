@@ -12,4 +12,51 @@
   }
  .custom-nav.nav-link:hover {
      color:#e7b964;
+ } 
+ /*--menu section--*/
+ #menu {
+    background-color: #cce7ce;
+     padding: 60px 0;
  }
+  #menu h2 {
+    font-size:2.2rem;
+     color:#222;
+      text-transform: uppercase;
+       letter-spacing: 1px;
+  } 
+  #menu p {
+    color:#222; 
+    font-size: 1rem;
+  } 
+  /*--menu cards--*/
+   .menu-card {
+       border: none; 
+       border-radius: 15px;
+        overflow:hidden;
+        transition: transform 0.3s ease-in-out; 
+        background-color:#222
+   } 
+   .menu-card:hover {
+      transform:translateY(-8px); 
+      box-shadow:0 15px 30px rgba(0,0,0,0.15);
+   }
+    .card-img-top {
+       width:100%;
+        height:220px;
+         object-fit: cover;
+    }
+    .card-body {
+       padding:20px;
+        text-align:center;
+    }
+     .card-title {
+       font-size:1 .3rem;
+        font-weight:700;
+         color:#222;
+          margin-bottom:10px;
+     }
+      .card-text { 
+         font-size:0 .95rem;
+          color:#222;
+           line-height:1.6;
+      }
