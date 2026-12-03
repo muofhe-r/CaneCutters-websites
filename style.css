@@ -60,6 +60,45 @@
           color:#222;
            line-height:1.6;
       }
+       /*--Daily specials section--*/
+        #specials {
+          background-color:#e7b964;
+           padding:60px 0; 
+           border-top:1px solid #222; 
+           border-bottom:1px solid #222
+           }
+            #specials h2 {
+                font-size: 2rem;
+                 font-weight:800;
+                  color:#e7b964;
+         }
+            #specials .text-muted {
+                color:#222;
+         }
+          /*The card*/
+           #specials .card {
+             border: none;
+              border-radius:16px;
+               overflow:hidden;
+                transition:transform 0.3s ,box-shadow 0.3s;
+                 border-left: 4px solid white; 
+                  box-shadow:0 4px 15px rgba(0,0,0,0.08);
+           }
+            #specials .card:hover {
+                height:200px;
+                 object-fit:cover; 
+                 width:100px;
+            }
+             #specials.card-body h5 {
+                font-size:1 .25rem;
+                 font-weight:700;
+                  margin-bottom:8px;
+             }
+              #specials .card-body p{
+                font-size:0 .95rem;
+                 line-height: 1.5;
+              }
+          
        /*--Visit Us section--*/
         #visit-us {
           background-color:#cce7ce;
