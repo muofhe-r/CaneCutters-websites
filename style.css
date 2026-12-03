@@ -13,6 +13,52 @@
  .custom-nav.nav-link:hover {
      color:#e7b964;
  } 
+  /*--hero section--*/
+   .hero-banner {
+      background:linear-gradient(0,0,0,0.65),rgba(0,0,0,0.65) url('images/hero-banner.jpg');
+       background-size:cover;
+        background-position:centre;
+         min-height:85vh;
+          display:flex;
+           align-items:center;
+            text-align:center;
+   }
+    .hero-banner .badge { 
+      font-size:0.95rem;
+       border-radius:20px;
+        letter-spacing:0.5px;
+    }
+     .hero-banner h1 {
+       font-size:3.2rem;
+        font-weight:800;
+         line-height:1.1;
+          color:#cce7ce;
+           text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+     }
+      .hero-subtitle {
+         font-size:1.25rem;
+          color:#222;
+           max-width: 650px;
+      }
+       /*--Buttons--*/
+       .hero-banner .btn {
+          border-radius: 30px;
+           padding:12px 28px;
+            font-weight: 700;
+       }
+        .hero-banner .btn-primary:hover { 
+         background-color: #cce7ce;
+          border-color: #222; 
+          color:#111;
+        }
+         .hero-banner .btn-primary:hover {
+             background-color: #e7b964;
+              border-color:#cce7ce;
+         }
+          .hero-banner.btn-outline-light:hover{
+             background-color: #fff;
+              color:#111;
+          }
  /*--menu section--*/
  #menu {
     background-color: #cce7ce;
