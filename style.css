@@ -1,4 +1,12 @@
-/*Navigation bar*/
+* {
+   box-sizing: border-box;
+}
+
+body {
+   overflow: hidden;
+}
+   
+ /*Navigation bar*/
  .custom-nav { 
     background-color:#cce7ce;
  } 
@@ -145,6 +153,11 @@
                 font-size:0 .95rem;
                  line-height: 1.5;
               }
+              #specials.image  {
+               height: 210px;
+               width: 100%;
+               object-fit: cover;
+              }
           
        /*--Visit Us section--*/
         #visit-us {
@@ -164,5 +177,16 @@
              font-size:0.95rem;
               color:#222;
                margin:0;
+          }
+          
+          .menu-card img, .card img {
+            width: 100%;
+             height: 220px;
+              object-fit: cover;
+          }
+
+          .row {
+            margin-left: 0;
+             margin-right: 0;
           }
           
