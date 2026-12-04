@@ -115,82 +115,86 @@ body {
           color:#222;
            line-height: 1.6;
       }
-       /*--Force fix for daily special--*/
-        #special {
-           display: block !important;
-            overflow: hidden !important;
-          }
-           #special .row,
-            #special .special-container,
-             #special .cards { 
-             display: grid !important;
-             grid-template-columns: 1fr 1fr !important;
-              gap:20px !important;
-               max-width: 100px;
-               margin: 0 auto;
-                animation: none;
-                transform: none;
-                   overflow: visible;
-             }
-              #special .card,
-              #special .col,
-              #special .specila -card {
-                width:100% ;
-                max-width: 100%;
-                min-width: 0;
-                 flex: none;
-                  animation: none; 
-                  transform: none;
-              }
-               #specila .card img,
-                #specila .col img { 
-                  width: 100px;
-                  height: 220px;
-                   object-fit: cover;
-                }
-                #special h3, #specila h4 { 
-                  width: 100px;
-                   white-space: normal;
-                    word-break: normal;
-                     letter-spacing: normal;
-                }
-            /*--on phone ,stack them*/
-             @media (max-width: 700px) {
-             #specila .row,
-              #specila .specials-container { 
-                  grid-template-columns: 1fr;
-                }
-              
-             }
+      /* === FORCE FIX FOR DAILY SPECIALS === */
+#specials {
+  display: block !important;
+  overflow: hidden !important;
+}
 
-          /*The card*/
-           #specials .card {
-             border: none;
-              border-radius:16px;
-               overflow:hidden;
-                transition:transform 0.3s ,box-shadow 0.3s;
-                 border-left: 4px solid white; 
-                  box-shadow:0 4px 15px rgba(0,0,0,0.08);
-           }
-            #specials .card:hover {
-                height:200px;
-                 object-fit:cover; 
-                 width:100px;
-            }
-             #specials.card-body h5 {
-                font-size:1 .25rem;
-                 font-weight:700;
-                  margin-bottom:8px;
+#specials .row,
+#specials .specials-container,
+#specials .cards {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 20px !important;
+  max-width: 1000px !important;
+  margin: 0 auto !important;
+  animation: none !important;
+  transform: none !important;
+  overflow: visible !important;
+}
+
+#specials .card,
+#specials .col,
+#specials .special-card {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  flex: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+#specials .card img,
+#specials .col img {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+}
+
+#specials h3, #specials h4 {
+  width: 100% !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  letter-spacing: normal !important;
+}
+
+/* On phone, stack them */
+@media (max-width: 700px) {
+  #specials .row,
+  #specials .specials-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/*--The card--*/
+ #specials .card {
+  border: none;
+  border-radius:16px;
+  overflow:hidden;
+  transition:transform 0.3s ,box-shadow 0.3s;
+    border-left: 4px solid white; 
+    box-shadow:0 4px 15px rgba(0,0,0,0.08); 
+    }
+ #specials .card:hover {
+   height:200px;
+    object-fit:cover; 
+     width:100px;
+    }
+  #specials.card-body h5 {
+     font-size:1 .25rem;
+    font-weight:700;
+        margin-bottom:8px;
              }
-              #specials .card-body p{
-                font-size:0 .95rem;
-                 line-height: 1.5;
-              }
-              #specials.image  {
-               height: 210px;
-               width: 100%;
-               object-fit: cover;
-              }
+  #specials .card-body p{
+font-size:0 .95rem;
+    line-height: 1.5;
+    }
+ #specials.image  {
+    height: 210px;
+    width: 100%;
+    object-fit: cover;
+    }
           
        /*--Visit Us section--*/
         #visit-us {
