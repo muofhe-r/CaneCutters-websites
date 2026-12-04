@@ -115,21 +115,54 @@ body {
           color:#222;
            line-height: 1.6;
       }
-       /*--Daily specials section--*/
-        #specials {
-          background-color:#e7b964;
-           padding:60px 0; 
-           border-top:1px solid #222; 
-           border-bottom:1px solid #222
-           }
-            #specials h2 {
-                font-size: 2rem;
-                 font-weight:800;
-                  color:#e7b964;
-         }
-            #specials .text-muted {
-                color:#222;
-         }
+       /*--Force fix for daily special--*/
+        #special {
+           display: block !important;
+            overflow: hidden !important;
+          }
+           #special .row,
+            #special .special-container,
+             #special .cards { 
+             display: grid !important;
+             grid-template-columns: 1fr 1fr !important;
+              gap:20px !important;
+               max-width: 100px;
+               margin: 0 auto;
+                animation: none;
+                transform: none;
+                   overflow: visible;
+             }
+              #special .card,
+              #special .col,
+              #special .specila -card {
+                width:100% ;
+                max-width: 100%;
+                min-width: 0;
+                 flex: none;
+                  animation: none; 
+                  transform: none;
+              }
+               #specila .card img,
+                #specila .col img { 
+                  width: 100px;
+                  height: 220px;
+                   object-fit: cover;
+                }
+                #special h3, #specila h4 { 
+                  width: 100px;
+                   white-space: normal;
+                    word-break: normal;
+                     letter-spacing: normal;
+                }
+            /*--on phone ,stack them*/
+             @media (max-width: 700px) {
+             #specila .row,
+              #specila .specials-container { 
+                  grid-template-columns: 1fr;
+                }
+              
+             }
+
           /*The card*/
            #specials .card {
              border: none;
