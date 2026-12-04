@@ -11,7 +11,7 @@ body {
     background-color:#cce7ce;
  } 
  .custom-nav.Navbar-brand {
-    color:white;
+    color:rgb(19, 19, 19);
     font-size:24px;
  }
   .custom-nav.nav-link {
